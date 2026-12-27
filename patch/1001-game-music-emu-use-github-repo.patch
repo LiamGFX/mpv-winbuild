@@ -1,0 +1,23 @@
+From e9752945df9d1a0fdecae36ddbd99bc1a4117e82 Mon Sep 17 00:00:00 2001
+From: Liam F <275760731+PrimaryCodex@users.noreply.github.com>
+Date: Sun, 27 Dec 2026 00:55:32 +0000
+Subject: [PATCH] game-music-emu: use the GitHub repo (Bitbucket one is gone)
+
+---
+ packages/game-music-emu.cmake | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/packages/game-music-emu.cmake b/packages/game-music-emu.cmake
+index 06b4316..aa69c7c 100644
+--- a/packages/game-music-emu.cmake
++++ b/packages/game-music-emu.cmake
+@@ -1,5 +1,5 @@
+ ExternalProject_Add(game-music-emu
+-    GIT_REPOSITORY https://bitbucket.org/mpyne/game-music-emu.git
++    GIT_REPOSITORY https://github.com/libgme/game-music-emu.git
+     SOURCE_DIR ${SOURCE_LOCATION}
+     GIT_CLONE_FLAGS "--filter=tree:0"
+     UPDATE_COMMAND ""
+-- 
+2.43.0
+
